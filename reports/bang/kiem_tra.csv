@@ -1,0 +1,5 @@
+﻿mo_hinh,MAE,RMSE,MAPE,R2,sai_so_trung_vi
+Hồi quy tuyến tính,4.017,7.818,27.171,0.758,19.957
+Cây quyết định,4.383,7.614,31.292,0.771,22.133
+XGBoost mặc định,4.063,7.454,26.396,0.78,19.501
+XGBoost tinh chỉnh,3.471,6.346,22.972,0.841,16.677

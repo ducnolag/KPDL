@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Sinh lại được từ dữ liệu gốc
+data/exports/
+data/interim/*
+data/processed/*
+models/*
+!**/.gitkeep
+
+# File tạm của công cụ thu thập và của Excel
+*.tmp
+~$*

@@ -1,0 +1,7 @@
+openpyxl
+pandas
+numpy
+scipy
+scikit-learn
+xgboost
+matplotlib

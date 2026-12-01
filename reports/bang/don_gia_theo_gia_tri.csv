@@ -1,0 +1,71 @@
+﻿thuoc_tinh,nhom,gia_tri,so_tin,don_gia_trung_vi
+loai_nha,nha_dat,biệt thự,113,251.9
+loai_nha,nha_dat,liền kề,109,280.8
+loai_nha,nha_dat,nhà riêng,2003,242.9
+loai_nha,nha_dat,shophouse,17,333.3
+vi_tri,nha_dat,mặt phố,1309,250.0
+vi_tri,nha_dat,ngõ chưa rõ,554,227.3
+vi_tri,nha_dat,ngõ ô tô,151,239.6
+quan_huyen,nha_dat,Ba Đình,137,323.1
+quan_huyen,nha_dat,Bắc Từ Liêm,74,229.1
+quan_huyen,nha_dat,Chương Mỹ,13,81.4
+quan_huyen,nha_dat,Cầu Giấy,190,296.0
+quan_huyen,nha_dat,Gia Lâm,37,196.7
+quan_huyen,nha_dat,Hai Bà Trưng,252,248.3
+quan_huyen,nha_dat,Hoài Đức,46,165.0
+quan_huyen,nha_dat,Hoàn Kiếm,40,652.7
+quan_huyen,nha_dat,Hoàng Mai,206,235.2
+quan_huyen,nha_dat,Hà Đông,154,226.3
+quan_huyen,nha_dat,Long Biên,277,244.4
+quan_huyen,nha_dat,Mê Linh,35,73.2
+quan_huyen,nha_dat,Nam Từ Liêm,104,216.5
+quan_huyen,nha_dat,Quốc Oai,14,79.9
+quan_huyen,nha_dat,Sóc Sơn,25,26.2
+quan_huyen,nha_dat,Thanh Trì,74,188.2
+quan_huyen,nha_dat,Thanh Xuân,126,304.1
+quan_huyen,nha_dat,Thường Tín,10,170.0
+quan_huyen,nha_dat,Tây Hồ,98,316.1
+quan_huyen,nha_dat,Đan Phượng,24,135.4
+quan_huyen,nha_dat,Đông Anh,49,82.2
+quan_huyen,nha_dat,Đống Đa,248,267.0
+quan_huyen,chung_cu,Ba Đình,37,67.0
+quan_huyen,chung_cu,Bắc Từ Liêm,65,83.0
+quan_huyen,chung_cu,Cầu Giấy,122,86.8
+quan_huyen,chung_cu,Gia Lâm,91,55.6
+quan_huyen,chung_cu,Hai Bà Trưng,37,76.8
+quan_huyen,chung_cu,Hoài Đức,33,71.4
+quan_huyen,chung_cu,Hoàng Mai,139,64.5
+quan_huyen,chung_cu,Hà Đông,59,62.0
+quan_huyen,chung_cu,Long Biên,62,66.2
+quan_huyen,chung_cu,Nam Từ Liêm,276,69.9
+quan_huyen,chung_cu,Thanh Trì,14,67.1
+quan_huyen,chung_cu,Thanh Xuân,87,67.2
+quan_huyen,chung_cu,Tây Hồ,84,90.1
+quan_huyen,chung_cu,Đống Đa,52,42.5
+phap_ly,nha_dat,có sổ,1346,250.0
+phap_ly,nha_dat,hợp đồng mua bán,20,153.1
+phap_ly,chung_cu,có sổ,527,70.9
+phap_ly,chung_cu,hợp đồng mua bán,88,40.3
+phap_ly,chung_cu,đang chờ sổ,14,54.1
+noi_that,nha_dat,cao cấp,110,258.3
+noi_that,nha_dat,cơ bản,48,172.5
+noi_that,nha_dat,không,14,202.9
+noi_that,nha_dat,đầy đủ,609,213.0
+noi_that,chung_cu,cao cấp,112,51.9
+noi_that,chung_cu,cơ bản,39,61.0
+noi_that,chung_cu,đầy đủ,563,67.4
+huong_nha,nha_dat,Bắc,16,225.5
+huong_nha,nha_dat,Nam,17,274.3
+huong_nha,nha_dat,Tây,16,277.0
+huong_nha,nha_dat,Tây Bắc,24,258.2
+huong_nha,nha_dat,Tây Nam,17,218.8
+huong_nha,nha_dat,Đông,15,265.1
+huong_nha,nha_dat,Đông Bắc,43,258.1
+huong_nha,nha_dat,Đông Nam,59,232.5
+huong_nha,chung_cu,Nam,13,80.0
+huong_nha,chung_cu,Tây,12,47.0
+huong_nha,chung_cu,Tây Bắc,22,66.3
+huong_nha,chung_cu,Tây Nam,21,64.1
+huong_nha,chung_cu,Đông,15,29.2
+huong_nha,chung_cu,Đông Bắc,15,70.6
+huong_nha,chung_cu,Đông Nam,41,34.6
