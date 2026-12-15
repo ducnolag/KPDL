@@ -3,6 +3,8 @@ pandas
 numpy
 scipy
 scikit-learn
+joblib
 xgboost
 lightgbm
 matplotlib
+ipykernel
