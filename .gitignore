@@ -14,3 +14,7 @@ models/*
 # File tạm của công cụ thu thập và của Excel
 *.tmp
 ~$*
+docs/ket_qua_cac_lan_chay.md
+docs/ghi_chep_cuoc_tro_chuyen.md
+docs/bao_cao/chuong_3_1_2.md
+docs/bao_cao/chuong_3_1_2.docx
